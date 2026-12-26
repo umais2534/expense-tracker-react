@@ -26,3 +26,9 @@ yarn-error.log*
 # IDE
 .vscode
 .idea
+node_modules/
+.env.*.local
+build/
+dist/
+.next/
+*.log
